@@ -1,42 +1,186 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bs-primary: #2563eb;
+  --bs-success: #16a34a;
+  --bs-info: #8b5cf6;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+
+/* Ajouter un effet d'ombre */
+.hover-shadow {
+    height: 100%;
+    transition: all .3s ease;
 }
 
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
+/* Lorsque la souris passe dessus on utilise la propriétée :hover */
+.hover-shadow:hover {
+    cursor: pointer;
+    box-shadow: 5px 5px 5px 0 rgba(0, 0, 0, 0.08);
+    color: #00b834;
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.hover-border {
+    transition: all .3s ease;
+    height: 100%
 }
 
+/* Lorsque la souris passe dessus on utilise la propriétée :hover */
+.hover-border:hover {
+    border: 1px solid #00b834;
+}
+
+.hover-border:hover .boutons {
+    visibility: visible;
+    transition: visible .3s ease;
+}
+
+
+
+
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+.img-hover {
+  transition: transform 0.3s ease;
+}
+
+.card-hover:hover .img-hover {
+  transform: scale(1.05);
+}
+
+.text-primary-custom {
+  color: #2563eb !important;
+}
+
+.text-success-custom {
+  color: #16a34a !important;
+}
+
+.text-info-custom {
+  color: #8b5cf6 !important;
+}
+
+.bg-primary-custom {
+  background-color: #2563eb !important;
+}
+
+.bg-success-custom {
+  background-color: #16a34a !important;
+}
+
+.bg-info-custom {
+  background-color: #8b5cf6 !important;
+}
+
+.btn-primary-custom {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+.btn-primary-custom:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.btn-success-custom {
+  background-color: #16a34a;
+  border-color: #16a34a;
+}
+
+.btn-success-custom:hover {
+  background-color: #15803d;
+  border-color: #15803d;
+}
+
+.btn-info-custom {
+  background-color: #8b5cf6;
+  border-color: #8b5cf6;
+}
+
+.btn-info-custom:hover {
+  background-color: #7c3aed;
+  border-color: #7c3aed;
+}
+
+.sticky-top-custom {
+  position: sticky;
+  top: 1rem;
+}
+
+
+
+.text-primary-custom {
+  color: #2563eb !important;
+}
+
+.btn-primary-custom {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+.btn-primary-custom:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.text-success-custom {
+  color: #16a34a !important;
+}
+
+.btn-success-custom {
+  background-color: #16a34a;
+  border-color: #16a34a;
+}
+
+.btn-success-custom:hover {
+  background-color: #15803d;
+  border-color: #15803d;
+}
+
+.text-info-custom {
+  color: #8b5cf6 !important;
+}
+
+.btn-info-custom {
+  background-color: #8b5cf6;
+  border-color: #8b5cf6;
+}
+
+.btn-info-custom:hover {
+  background-color: #7c3aed;
+  border-color: #7c3aed;
+}
+
+.sticky-top-custom {
+  position: sticky;
+  top: 1rem;
+}
+
+
+
+
+/* Transitions fluides */
 * {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
-}
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+
+
+/*pour personnaliser l'affiche sur petit écran et tablete */
+@media (max-width: 999px) {
+    .bordure {
+        border: none;
+    }
+}
+/* Pour les écrans de bureau */
+@media (min-width: 1000px) {
+    .bordure {
+        border: 1px solid #00b834;
+    }
 }
